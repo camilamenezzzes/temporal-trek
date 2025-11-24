@@ -48,9 +48,7 @@
     {"$GMFolder":"","%Name":"Tiles","folderPath":"folders/Sprites/Tiles.yy","name":"Tiles","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Traps","folderPath":"folders/Sprites/Traps.yy","name":"Traps","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
-  "ForcedPrefabProjectReferences":[
-    {"link":"io.gamemaker.sdfshaders-1.0.0","name":"io.gamemaker.sdfshaders-1.0.0","path":"io.gamemaker.sdfshaders-1.0.0.yyp",},
-  ],
+  "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"Captain Clown Nose.aseprite","CopyToMask":-1,"filePath":"datafiles/Captain Clown Nose/Aseprite","name":"Captain Clown Nose.aseprite","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"Dialogue.aseprite","CopyToMask":-1,"filePath":"datafiles/Captain Clown Nose/Aseprite","name":"Dialogue.aseprite","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
@@ -1282,7 +1280,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.1.210",
+    "IDEVersion":"2024.14.0.207",
   },
   "name":"Temporal Trek up",
   "resources":[

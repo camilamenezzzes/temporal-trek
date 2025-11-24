@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"windrise_background",
   "bboxMode":0,
-  "bbox_bottom":339,
+  "bbox_bottom":767,
   "bbox_left":0,
-  "bbox_right":599,
+  "bbox_right":1343,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"57727b8a-37fc-48ce-9566-a3193f65a810","name":"57727b8a-37fc-48ce-9566-a3193f65a810","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"50442c94-70a6-468b-8687-b2340a9b3886","name":"50442c94-70a6-468b-8687-b2340a9b3886","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":340,
+  "height":768,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"fcc51930-9c53-4935-834d-df6034503ae3","blendMode":0,"displayName":"default","isLocked":false,"name":"fcc51930-9c53-4935-834d-df6034503ae3","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"a06b2bd8-dff6-40b9-b4d1-0ce340ac9fb9","blendMode":0,"displayName":"default","isLocked":false,"name":"a06b2bd8-dff6-40b9-b4d1-0ce340ac9fb9","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"windrise_background",
   "nineSlice":null,
@@ -71,8 +71,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"57727b8a-37fc-48ce-9566-a3193f65a810","path":"sprites/windrise_background/windrise_background.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4d401d73-e369-4846-9a63-92a5f1972bdf","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"50442c94-70a6-468b-8687-b2340a9b3886","path":"sprites/windrise_background/windrise_background.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f392e2e5-fcea-4936-8981-df3fc9c6f36a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -88,5 +88,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":600,
+  "width":1344,
 }
